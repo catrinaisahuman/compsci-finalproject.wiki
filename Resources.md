@@ -14,6 +14,7 @@ chain rule
 
 https://medium.freecodecamp.org/building-a-3-layer-neural-network-from-scratch-99239c4af5d3
 https://www.kaggle.com/jantinbergen/challenge-1-bletchley-three-layer-nnetwork
+
 wine network thing
 
 intro to deep learning
